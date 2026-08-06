@@ -1,0 +1,24 @@
+{
+  "name": "movie-sql-main",
+  "version": "1.0.0",
+  "description": "This project is a Movie Web Application that allows users to search for movies, view detailed information, and manage a personal watchlist. The application integrates with a PostgreSQL relational database to store user information and watchlist data, ensuring persistence across sessions. Users can interact with the app via a clean and intuitive interface while the backend handles data retrieval, storage, and API requests from TMDb and OMDb.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RoikejuniorHaringanji/Movie-SQL-Main.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RoikejuniorHaringanji/Movie-SQL-Main/issues"
+  },
+  "homepage": "https://github.com/RoikejuniorHaringanji/Movie-SQL-Main#readme",
+  "dependencies": {
+    "pg": "^8.22.0"
+  }
+}
